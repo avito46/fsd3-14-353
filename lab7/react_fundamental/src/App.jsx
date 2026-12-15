@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Products from './components/products';
+import Products from './components/Products';
 // import BookList from './components/BookList';
 // import Weblist from './components/Weblist';
 // import Btn from './components/Btn';
