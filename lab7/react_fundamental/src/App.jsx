@@ -1,32 +1,11 @@
-import React, { useState } from 'react';
-import Products from './components/Products';
-// import BookList from './components/BookList';
-// import Weblist from './components/Weblist';
-// import Btn from './components/Btn';
-// import Btndec from './components/Btndec';
+import Login from "./components/Login";
 
-const App = () => {
-  const [counter, setCounter] = useState(0);
-
-  const handleIncrement = () => {
-    setCounter((prev) => prev + 1);
-  };
-
-  const handleDecrement = () => {
-    setCounter((prev) => Math.max(0, prev - 1));
-  };
-
+function App() {
   return (
     <div>
-      {/* 
-      <h1>hello world</h1>
-      <h3>{counter}</h3>
-      <Btn onIncrement={handleIncrement} />
-      <Btndec onDecrement={handleDecrement} /> 
-      */}
-      <Products />
+      <Login />
     </div>
   );
-};
+}
 
 export default App;
